@@ -1,0 +1,4 @@
+venv/
+
+pycache/ # python 캐시
+*.pyc
